@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Currency Converter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h2>Currency Converter</h2>
+
+  <div class="row">
+    <label>From:</label>
+    <select id="inputCurrency"></select>
+    <input type="number" id="amount" placeholder="Amount">
+  </div>
+
+  <div class="row">
+    <label>To:</label>
+    <select id="outputCurrency"></select>
+  </div>
+
+  <button onclick="convert()">Convert</button>
+
+  <h3>Result:</h3>
+  <div id="result"></div>
+
+  <script src="converter.js"></script>
+</body>
+</html>
